@@ -1,9 +1,6 @@
 #!/bin/sh
 
-# Use the user provided pulseaudio latency or 80ms if unprovided.
-# This is to fix crackling audio issues when running inside of the container.
-PULSE_LATENCY_MSEC=${PULSE_LATENCY_MSEC:-80}
-export PULSE_LATENCY_MSEC
+export TMPDIR="$XDG_RUNTIME_DIR/app/$FLATPAK_ID"
+export APPIMAGE_EXTRACT_AND_RUN=1
 
-exec /app/extra/runescape-launcher "$@"
-
+exec zypak-wrapper /app/extra/jagex-launcher/jagex-launcher.bin --ozone-platform=x11 "$@"

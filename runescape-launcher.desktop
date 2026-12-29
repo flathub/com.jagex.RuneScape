@@ -6,7 +6,8 @@ GenericName=RuneScape
 Comment=RuneScape - A Free MMORPG from Jagex Ltd.
 Icon=com.jagex.RuneScape
 Terminal=false
-Exec=runescape %u
+Exec=runescape %U
 Categories=Game;
-MimeType=x-scheme-handler/rs-launch;x-scheme-handler/rs-launchs
+StartupWMClass=jagex-launcher
+MimeType=x-scheme-handler/rshub;
 
